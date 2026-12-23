@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Grid Garage</title>
+    <link rel="stylesheet" href="garage-grid.css">
+    <style>
+        h1{
+            margin: 0px;
+            color: #A855F7;
+        }
+        
+        .garage-container {                                      
+            background-color: #0F172A;
+            padding: 10px;
+            text-align: center;            
+        }
+
+        .grid-garage {
+            display: grid;
+            min-height: 200px;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(3, 1fr);            
+            background-color: #1E293B;
+            gap: 10px;
+            padding: 10px;            
+            border: 3px solid #687486 ;
+            border-radius: 10px;            
+        }
+
+        .roadway { 
+            display: grid;
+            color: #CBD5E1;           
+            background-color: #0F172A;
+            grid-column: 2/3;
+            grid-row: 1/span 3;
+            align-items: center; 
+            justify-items: center;  
+            border-left: 3px dashed #E2E8F0;  
+            border-right: 3px dashed #E2E8F0;                   
+        }     
+        
+        .parking-spot {
+            display: grid;
+            background-color: #334155;
+            align-items: center;
+            justify-items: center;
+            border: 3px solid #687486 ;
+            border-radius: 10px;
+            font-size: 2rem
+        }
+
+        .vip-limo{
+            grid-column: 3;
+            grid-row: 2/span 2;
+            background-color: #3B0764;            
+        }
+
+        .spot-1 {
+            grid-column: 1;
+            grid-row: 1;
+        }
+        .spot-2 {
+            grid-column: 3;
+            grid-row: 1;
+        }
+        .spot-3 {
+            grid-column: 1;
+            grid-row: 2;
+        }
+        .spot-4 {
+            grid-column: 1;
+            grid-row: 3;
+        }
+        
+
+        
+        
+    </style>
+</head>
+    
+<body>
+
+    <div class="garage-container">
+        <h1>CSS Grid Parkeringshus (2D)</h1>
+        
+        <div class="grid-garage">
+            <div class="roadway">⬇️ INFART / KÖRBANA ⬆️</div>
+            <div class="parking-spot spot-1">🚗</div>
+            <div class="parking-spot spot-2">🚕</div>
+            <div class="parking-spot spot-3">🚙</div>
+            <div class="parking-spot spot-4">🚌</div>
+            <div class="parking-spot vip-limo">🚐💨</div>         
+        </div>
+    </div>
+
+</body>
+</html>
